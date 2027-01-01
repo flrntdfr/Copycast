@@ -344,7 +344,7 @@ requires-dist = [
     { name = "sse-starlette", specifier = "==3.4.11" },
     { name = "structlog", specifier = "==26.1.0" },
     { name = "uvicorn", extras = ["standard"], specifier = "==0.52.4" },
-    { name = "yt-dlp", extras = ["default"], specifier = "==2026.12.14.235905.dev0" },
+    { name = "yt-dlp", extras = ["default"], specifier = "==2026.12.22.232701.dev0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1725,11 +1725,11 @@ wheels = [
 
 [[package]]
 name = "yt-dlp"
-version = "2026.12.14.235905.dev0"
+version = "2026.12.22.232701.dev0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/35/16/a1b26ea2bb1c08b1a5331530f000d05c31ef96750077fd7a9e90548d63c5/yt_dlp-2026.12.14.235905.dev0.tar.gz", hash = "sha256:2e73a29be74ef49e8329e5fad1912f3707e9dffc9ab56b16c7d33129efd8fd45", size = 3071299, upload-time = "2026-12-15T00:03:58.975Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/63/5678797f81a662f4c7341b39f3271752af485c1636153760c396458e45b4/yt_dlp-2026.12.22.232701.dev0.tar.gz", hash = "sha256:7eba269f168417f5a54d19050023fe2ef59f571d90679347ac9e51c08aa18d94", size = 3075143, upload-time = "2026-12-22T23:34:41.143Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3c/b1/a35cc909b3b91b07bfc3c621b8114a21b15e6a0d09f4e16f8a54500c893e/yt_dlp-2026.12.14.235905.dev0-py3-none-any.whl", hash = "sha256:ce25efadaac0c1800fbfa60605187b8154b844de18ce55b4c33d93c32f1f5366", size = 3201508, upload-time = "2026-12-15T00:03:56.612Z" },
+    { url = "https://files.pythonhosted.org/packages/06/f3/0a910f553fc0a0b804039b7dbf6597043c0cdafd7d425716f641d9a62a8a/yt_dlp-2026.12.22.232701.dev0-py3-none-any.whl", hash = "sha256:dedf6d52b3476a791e648bbe037a75bb6a783c1ebf97c288013d7315bcf425ae", size = 3203823, upload-time = "2026-12-22T23:34:39.412Z" },
 ]
 
 [package.optional-dependencies]
